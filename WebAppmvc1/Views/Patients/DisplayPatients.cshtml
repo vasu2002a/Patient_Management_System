@@ -1,0 +1,46 @@
+﻿@using WebAppmvc1.Models;
+@model List<Patient>
+
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>DisplayPatients</title>
+</head>
+<body>
+    <table>
+        <tr>
+            <td>pid</td>
+            <td>fname</td>
+            <td>lname</td>
+            <td>age</td>
+            <td>bg</td>
+            <td></td>
+        </tr>
+        @foreach (var iteam in Model)
+        {
+         <tr>
+            <td>@iteam.Pid</td>
+                <td>@iteam.Fname</td>
+                <td>@iteam.Lname</td>
+                <td>@iteam.Age</td>
+                <td>@iteam.Bg</td>
+                <td>
+                    @Html.ActionLink("Delete","DeletePatient",new{id=iteam.Pid})||
+                    @Html.ActionLink("Edit","EditPatient",new{id=iteam.Pid})||
+                    
+                </td>
+            
+        </tr>
+        } 
+@* 
+        <tr>
+            <td>@Model[0].Pid</td>
+        </tr> *@
+
+
+    </table>
+</body>
+</html>

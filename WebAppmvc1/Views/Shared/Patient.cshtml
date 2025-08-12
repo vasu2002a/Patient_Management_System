@@ -1,0 +1,62 @@
+﻿@using WebAppmvc1.Models;
+@model Patient
+
+
+
+<div>
+    @using (Html.BeginForm())
+    {
+        <fieldset style="border:2px solid #ccc; padding:20px; width:400px;">
+            <legend style="font-weight:bold; font-size:1.2em;">Patient Registration Form</legend>
+
+          
+                <label>Pid</label><br />
+
+            @Html.TextBoxFor(x => x.Pid)
+            @Html.ValidationMessageFor(x => x.Pid)
+
+                <br />
+                <br/>
+            
+
+                <label>Fname</label><br />
+
+            @Html.TextBoxFor(x => x.Fname)
+            @Html.ValidationMessageFor(x => x.Fname)
+
+            <br />
+            <br />
+
+            
+                <label>Lname</label><br />
+
+            @Html.TextBoxFor(x => x.Lname)
+            @Html.ValidationMessageFor(x => x.Lname)
+
+            <br />
+            <br />
+
+           
+                <label>Age</label><br />
+
+            @Html.TextBoxFor(x => x.Age)
+            @Html.ValidationMessageFor(x => x.Age)
+
+            <br />
+            <br />
+
+           
+                <label>Bg</label><br />
+
+            @Html.TextBoxFor(x => x.Bg)
+            @Html.ValidationMessageFor(x => x.Bg)
+
+            <br />
+            <br />
+
+            
+                <input type="submit" value="Submit" class="btn btn-primary" />
+            
+        </fieldset>
+    }
+</div>
